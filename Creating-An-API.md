@@ -32,3 +32,5 @@ class PublicApi < JSONAPIonify::Base
 
 end
 ```
+
+Now that you have created your API, [[Define a Resource]]
