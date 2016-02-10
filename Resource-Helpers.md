@@ -3,6 +3,8 @@ In order to make setting up your resource easier, the framework defines a series
 of helpers. Some of these helpers are somewhat required for your [[Resource Actions]] to
 work properly.
 
+##### `#id`
+
 ##### `#scope`
 
 ##### `#collection`
