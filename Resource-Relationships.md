@@ -48,16 +48,16 @@ MyApi.define_resource :users do
       context.collection = context.owner.posts
     end
 
-    replace do |context|
-      context.owner.posts = context.request_instances
-    end
-
     add do |context|
       context.owner.posts += context.request_instances
     end
 
     remove do |context|
       context.owner.posts -= context.request_instances
+    end
+
+    replace do |context|
+      context.owner.posts = context.request_instances
     end
   end
 end
