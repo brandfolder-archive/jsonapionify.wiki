@@ -11,9 +11,7 @@ There are two relationship methods available for resources. `#relates_to_one` an
 
 Relates to one defines singular relationships, these relationships support a `create`, `show`, and `replace` method within their block definition. Optionally, if the name of the relationship does not match a resource, a `resource` option may be provided.
 
-example:
-
-```
+```ruby
 MyApi.define_resource :users do
   relates_to_one :profile, resource: :profile do
     create do |context|
